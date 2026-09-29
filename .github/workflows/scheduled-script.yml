@@ -26,13 +26,13 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
     
-    - name: Run Python script
-      env:
-        BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-        CHAT_ID: ${{ secrets.CHAT_ID }}
-        API_KEY: ${{ secrets.API_KEY }}
-        FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
-      run: python Monitor_de_stocks_v15.py
+   # - name: Run Python script
+   #   env:
+   #     BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+   #     CHAT_ID: ${{ secrets.CHAT_ID }}
+   #     API_KEY: ${{ secrets.API_KEY }}
+   #     FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+   #   run: python Monitor_de_stocks_v15.py
 
     - name: Commit and push changes
       run: |
